@@ -1,6 +1,4 @@
-/* =========================================
-   VARIÁVEIS E IDENTIDADE VISUAL
-   ========================================= */
+ */
 :root {
   --creme: #FBF3E2;
   --creme-card: #FFFBF3;
@@ -112,10 +110,10 @@ a {
 }
 
 .logo-subtitle {
-  font-family: var(--font-script);
-  font-size: 1.25rem;
+  font-family: 'Mrs Saint Delafield' ,cursive;
+  font-size: 1.85rem;
   color: var(--salvia);
-  margin-top: -2px;
+  margin-top: -4px;
 }
 
 .nav {
@@ -346,13 +344,6 @@ a {
   font-size: 0.98rem;
 }
 
-/* 5 Mini Cards Superiores */
-.mini-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 16px;
-  margin-bottom: 48px;
-}
 
 .mini-card {
   background-color: var(--creme-card);
